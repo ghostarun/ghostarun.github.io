@@ -1,0 +1,164 @@
+{
+  "owner": "ghostarun",
+  "updatedAt": "2026-12-17",
+  "releases": [
+    {
+      "repo": "zeroframe",
+      "name": "ZeroFrame",
+      "category": "windows",
+      "tag": "v8.0.0",
+      "platform": "Windows 11 x64",
+      "summary": "Local-first, Vanguard-safe OBS WGC gaming clipper, OLED VOD review studio, 4-track audio mixer, instant Discord <10 MB & 9:16 Shorts exporter, and optional broadcast overlay suite for OW2, Valorant & THE FINALS.",
+      "highlights": [
+        "0 MB UI footprint while gaming",
+        "Self-contained Windows installer & portable ZIP",
+        "VOD Telestrator, Death Reel & ntfy/Discord queue alerts"
+      ],
+      "downloadLabel": "Download Installer (.exe)",
+      "fallbackDownloadUrl": "https://github.com/ghostarun/zeroframe/releases/latest",
+      "setupUrl": "https://github.com/ghostarun/zeroframe/blob/main/FRIENDS-BETA-SETUP.md",
+      "changelogUrl": "https://github.com/ghostarun/zeroframe/blob/main/CHANGELOG.md",
+      "featured": true
+    },
+    {
+      "repo": "creepyvault",
+      "name": "CreepyVault",
+      "category": "windows",
+      "tag": "v1.6.0",
+      "platform": "Windows 11 x64",
+      "summary": "100% offline, zero-network, zero-NuGet C# (.NET 10) encrypted personal alt-account vault and safe launcher switcher for Battle.net and Riot Client with PIN + Windows DPAPI + AES-256-GCM encryption.",
+      "highlights": [
+        "Physically offline — zero network APIs imported",
+        "PBKDF2-600k + HKDF + AES-256-GCM + DPAPI",
+        "History-excluded auto-wiping clipboard & active-game guard"
+      ],
+      "downloadLabel": "Download Portable ZIP",
+      "fallbackDownloadUrl": "https://github.com/ghostarun/creepyvault/releases/latest",
+      "setupUrl": "https://github.com/ghostarun/creepyvault#readme",
+      "changelogUrl": "https://github.com/ghostarun/creepyvault/blob/main/CHANGELOG.md",
+      "featured": true
+    },
+    {
+      "repo": "dentobot-glassbox",
+      "name": "DentoBot Glass-Box",
+      "category": "robotics",
+      "tag": "v4.0.0",
+      "platform": "Web / Single-File HTML",
+      "summary": "Interactive 3D surgical robotics kinematics keynote and 5 explorable verification labs backed by URDF v3.1 5-DOF FK, Kabsch SVD registration, swept collision guard, and 2,000-sample W8.6 Monte Carlo analysis.",
+      "highlights": [
+        "Zero-install single-file offline HTML release",
+        "Three.js 3D co-design morphing & WCAG AAA themes",
+        "Deterministic 2,000-trial Monte Carlo + Tornado SVG export"
+      ],
+      "downloadLabel": "Download Offline HTML",
+      "fallbackDownloadUrl": "https://github.com/ghostarun/dentobot-glassbox/releases/latest",
+      "setupUrl": "https://github.com/ghostarun/dentobot-glassbox#readme",
+      "changelogUrl": "https://github.com/ghostarun/dentobot-glassbox/blob/main/CHANGELOG.md",
+      "featured": true
+    },
+    {
+      "repo": "control-center",
+      "name": "Control Center",
+      "category": "tools",
+      "tag": "v3.1.0",
+      "platform": "Node.js 20+ (Windows)",
+      "summary": "Zero-dependency local fleet dashboard and process launcher with strict loopback CSRF/DNS-rebinding defenses, managed-only stops, RAM/uptime telemetry, and opt-in LAN + offline SVG QR sharing.",
+      "highlights": [
+        "Zero external npm dependencies",
+        "Strict 127.0.0.1 defaults + 403 CSRF guard",
+        "11/11 automated security & lifecycle tests"
+      ],
+      "downloadLabel": "View Release",
+      "fallbackDownloadUrl": "https://github.com/ghostarun/control-center/releases/latest",
+      "setupUrl": "https://github.com/ghostarun/control-center#readme",
+      "changelogUrl": "https://github.com/ghostarun/control-center/blob/main/CHANGELOG.md",
+      "featured": false
+    },
+    {
+      "repo": "hammonds-arena",
+      "name": "Hammond's Arena",
+      "category": "gaming",
+      "tag": "v4.0.0",
+      "platform": "Web / Node.js",
+      "summary": "Three.js 3D pendulum grapple-physics arena sandbox across 3 arenas with AI Brawl, Boss Wave Survival, 10-ring Ghost Time-Trial, and a hardened zero-dep RFC 6455 LAN Party WebSocket server.",
+      "highlights": [
+        "3 custom 3D arenas & pendulum grapple physics",
+        "Hardened RFC 6455 LAN multiplayer server",
+        "21/21 automated physics & WebSocket tests"
+      ],
+      "downloadLabel": "View Release",
+      "fallbackDownloadUrl": "https://github.com/ghostarun/hammonds-arena/releases/latest",
+      "setupUrl": "https://github.com/ghostarun/hammonds-arena#readme",
+      "changelogUrl": "https://github.com/ghostarun/hammonds-arena/blob/main/CHANGELOG.md",
+      "featured": false
+    },
+    {
+      "repo": "merit-gg-india",
+      "name": "Merit.gg India",
+      "category": "gaming",
+      "tag": "v4.0.0",
+      "platform": "Node.js 22.5+ / Web",
+      "summary": "Merit-based Indian esports community, Glicko-2 ladder, strict 403 BLIND_LOCKED anonymized tryouts, balanced PUG solver, map-veto studio, 2D tactical whiteboard, and Discord bot scaffold.",
+      "highlights": [
+        "Node native node:sqlite WAL backend",
+        "Glicko-2 ratings + blind-tryout anonymity lock",
+        "17/17 automated API & security tests"
+      ],
+      "downloadLabel": "View Release",
+      "fallbackDownloadUrl": "https://github.com/ghostarun/merit-gg-india/releases/latest",
+      "setupUrl": "https://github.com/ghostarun/merit-gg-india#readme",
+      "changelogUrl": "https://github.com/ghostarun/merit-gg-india/blob/main/CHANGELOG.md",
+      "featured": false
+    },
+    {
+      "repo": "x1-desktop-apps",
+      "name": "X1 Desktop Apps",
+      "category": "tools",
+      "tag": "zeroframe-v7.5.0-stable",
+      "platform": ".NET 11 / WebView2",
+      "summary": "Native Windows C# desktop hosts powering ZeroFrame (tray, 2nd-monitor widget, RTSS PerfLogger, crash-journaled GameBoost), LogPoseDesktop, and the generic config-driven X1AppHost launcher.",
+      "highlights": [
+        "Single-instance Mutex + Named Pipe focus",
+        "Win32 JobObject guaranteed child process cleanup",
+        "Zero console window flash & dark title bars"
+      ],
+      "downloadLabel": "View Release",
+      "fallbackDownloadUrl": "https://github.com/ghostarun/x1-desktop-apps/releases/latest",
+      "setupUrl": "https://github.com/ghostarun/x1-desktop-apps#readme",
+      "changelogUrl": "https://github.com/ghostarun/x1-desktop-apps/blob/main/CHANGELOG.md",
+      "featured": false
+    }
+  ],
+  "archive": [
+    {
+      "name": "slicer_ros2_module",
+      "desc": "ROS 2 integration module for 3D Slicer surgical visualization pipelines.",
+      "url": "https://github.com/ghostarun/slicer_ros2_module"
+    },
+    {
+      "name": "3D_Slicer_custom_prototype",
+      "desc": "Custom 3D Slicer medical imaging and robotics prototype.",
+      "url": "https://github.com/ghostarun/3D_Slicer_custom_prototype"
+    },
+    {
+      "name": "DVRK_Motion_Control",
+      "desc": "da Vinci Research Kit (dVRK) surgical manipulator motion control.",
+      "url": "https://github.com/ghostarun/DVRK_Motion_Control"
+    },
+    {
+      "name": "MotionPlanning-Planners",
+      "desc": "Sampling-based and geometric motion planning implementations.",
+      "url": "https://github.com/ghostarun/MotionPlanning-Planners"
+    },
+    {
+      "name": "NeRF",
+      "desc": "Neural Radiance Fields 3D view synthesis implementation.",
+      "url": "https://github.com/ghostarun/NeRF"
+    },
+    {
+      "name": "VaIO-Deep",
+      "desc": "Deep visual-inertial odometry experiments and evaluation.",
+      "url": "https://github.com/ghostarun/VaIO-Deep"
+    }
+  ]
+}
