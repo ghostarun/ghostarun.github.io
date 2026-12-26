@@ -2,107 +2,204 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Taruneswar Ramuu — Open-Source Releases &amp; Engineering Portfolio</title>
-    <meta
-      name="description"
-      content="Open-source Windows apps, low-overhead gaming tools, offline security utilities, and robotics engineering releases by Taruneswar Ramuu (ghostarun)."
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Taruneswar Ramuu: robotics, 3D vision and Windows software</title>
+    <meta name="description" content="Robotics engineer in Chennai. Surgical and ultrasound robots, motion planning, 3D vision, and open-source Windows apps you can download." />
+    <meta name="theme-color" content="#06241f" />
+    <meta property="og:title" content="Taruneswar Ramuu" />
+    <meta property="og:description" content="Surgical and ultrasound robots, motion planning, 3D vision, and open-source Windows apps." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ghostarun.github.io/" />
+    <meta property="og:image" content="https://ghostarun.github.io/assets/img/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2306241f'/%3E%3Cg fill='%23ffb52e'%3E%3Ccircle cx='8' cy='9' r='2.4'/%3E%3Ccircle cx='16' cy='9' r='2.4'/%3E%3Ccircle cx='24' cy='9' r='2.4'/%3E%3Ccircle cx='16' cy='16.5' r='2.4'/%3E%3Ccircle cx='16' cy='24' r='2.4'/%3E%3C/g%3E%3C/svg%3E" />
+    <link rel="preload" href="./assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="#top">
-          <span class="brand-mark" aria-hidden="true">TR</span>
-          <span class="brand-name">Taruneswar Ramuu</span>
-        </a>
-        <nav class="nav" aria-label="Primary">
-          <a href="#releases">Releases</a>
-          <a href="#robotics">Robotics &amp; CV</a>
-          <a href="#verify">Verify Checksums</a>
-          <a href="https://github.com/ghostarun" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        </nav>
-      </div>
+    <a class="skip" href="#work">Skip to the work</a>
+
+    <header class="bar">
+      <a class="bar-name" href="#top">Taruneswar Ramuu</a>
+      <nav aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#workshop">Workshop</a>
+        <a class="wide-only" href="https://github.com/ghostarun">GitHub</a>
+        <button type="button" id="find-open" hidden>Search <kbd>Ctrl K</kbd></button>
+      </nav>
     </header>
 
     <main id="top">
-      <section class="hero">
-        <div class="container">
-          <p class="eyebrow">ghostarun · Chennai · Robotics &amp; Systems Engineering</p>
-          <h1>Local-first tools, shipped with real installers &amp; clean source.</h1>
-          <p class="lead">
-            Every public release I ship lives here — synced live with GitHub Releases, licensed under MIT,
-            and built to run locally on your own hardware without accounts, bloat, or telemetry.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#releases">Browse Releases</a>
-            <a class="btn btn-secondary" href="https://github.com/ghostarun?tab=repositories" target="_blank" rel="noopener noreferrer">
-              All Repositories
-            </a>
+      <div class="journey">
+        <div class="stage" aria-hidden="true">
+          <img id="render" src="./assets/img/dentobot-render.webp" width="1344" height="756" alt="" />
+          <canvas id="field"></canvas>
+        </div>
+
+        <section class="scene hero" data-shape="render">
+          <div class="hero-copy">
+            <h1 aria-label="Taruneswar Ramuu"><span class="line">Taruneswar</span><span class="line">Ramuu</span></h1>
+            <p class="lead">Robotics engineer in Chennai. I build machines that sense and move, and Windows software that runs on your own hardware.</p>
+            <p class="actions">
+              <a class="btn" href="#work">See the work</a>
+              <a class="btn btn-line" href="#downloads">Download the apps</a>
+            </p>
           </div>
+          <p class="note hero-note">DentoBot concept render, redrawn as points</p>
+        </section>
+
+        <section class="scene" id="work" data-shape="scan">
+          <div class="panel">
+            <h2>Robots that work on people</h2>
+            <p>A dental drill or an ultrasound probe has to know where it is, how hard it is pressing, and when to stop.</p>
+            <article class="lead-project" data-item="DentoBot Glass-Box" data-about="surgical robotics dental 3D kinematics">
+              <h3>DentoBot Glass-Box</h3>
+              <p>An offline 3D lab for a five-joint dental robot. Move the arm, register a jaw, and see which paths its collision guard refuses.</p>
+              <a class="btn" href="https://github.com/ghostarun/dentobot-glassbox/releases/latest" data-download="dentobot-glassbox">Download the lab</a>
+            </article>
+            <ul class="repos">
+              <li data-item="UR10_US"><a href="https://github.com/ghostarun/UR10_US">UR10_US</a><span>Autonomous ultrasound scanning with a UR10, FUTURE Lab at WPI</span></li>
+              <li data-item="Force-Estimation---Ultrasound"><a href="https://github.com/ghostarun/Force-Estimation---Ultrasound">Force-Estimation---Ultrasound</a><span>Estimating contact force during a scan</span></li>
+              <li data-item="USFE_WULPUS"><a href="https://github.com/ghostarun/USFE_WULPUS">USFE_WULPUS</a><span>Ultrasound force estimation with the WULPUS probe</span></li>
+              <li data-item="WULPUS"><a href="https://github.com/ghostarun/WULPUS">WULPUS</a><span>Experiments on the open-source WULPUS ultrasound platform</span></li>
+              <li data-item="DVRK_Motion_Control"><a href="https://github.com/ghostarun/DVRK_Motion_Control">DVRK_Motion_Control</a><span>Motion control on the da Vinci Research Kit</span></li>
+              <li data-item="3D_Slicer_custom_prototype"><a href="https://github.com/ghostarun/3D_Slicer_custom_prototype">3D_Slicer_custom_prototype</a><span>CT registration, segmentation and annotation workbench</span></li>
+              <li data-item="slicer_ros2_module"><a href="https://github.com/ghostarun/slicer_ros2_module">slicer_ros2_module</a><span>My fork of <a href="https://github.com/rosmed/slicer_ros2_module">rosmed’s</a> bridge between 3D Slicer and ROS 2</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="scene" data-shape="plan">
+          <div class="panel">
+            <h2>Finding a way through</h2>
+            <p>This is a real planner running in your browser. It grows a random tree around the obstacles until one branch reaches the goal.</p>
+            <p class="planner">
+              <button class="btn" type="button" id="replan" hidden>Move the obstacles</button>
+              <output id="plan-out"></output>
+            </p>
+            <ul class="repos">
+              <li data-item="MotionPlanning-Planners"><a href="https://github.com/ghostarun/MotionPlanning-Planners">MotionPlanning-Planners</a><span>Sampling-based and geometric planners, benchmarked</span></li>
+              <li data-item="MP_RG-RRT"><a href="https://github.com/ghostarun/MP_RG-RRT">MP_RG-RRT</a><span>Reachability-guided RRT for a car and a pendulum</span></li>
+              <li data-item="Sokoban-on-Ice---Motion-Planning"><a href="https://github.com/ghostarun/Sokoban-on-Ice---Motion-Planning">Sokoban-on-Ice---Motion-Planning</a><span>Planning pushes when every block slides</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="scene" data-shape="tower">
+          <div class="panel">
+            <h2>A place, rebuilt from photographs</h2>
+            <p>Work out where each camera stood, then recover the scene they were all looking at.</p>
+            <ul class="repos">
+              <li data-item="P2-SfM-NeRF"><a href="https://github.com/ghostarun/P2-SfM-NeRF">P2-SfM-NeRF</a><span>Structure from motion, then a neural radiance field</span></li>
+              <li data-item="NeRF"><a href="https://github.com/ghostarun/NeRF">NeRF</a><span>New views of a scene from a set of photos</span></li>
+              <li data-item="VaIO-Classical"><a href="https://github.com/ghostarun/VaIO-Classical">VaIO-Classical</a><span>Visual-inertial odometry, the classical way</span></li>
+              <li data-item="VaIO-Deep"><a href="https://github.com/ghostarun/VaIO-Deep">VaIO-Deep</a><span>The same problem with a learned model</span></li>
+              <li data-item="P3EinsteinVision"><a href="https://github.com/ghostarun/P3EinsteinVision">P3EinsteinVision</a><span>Road scenes rebuilt in 3D from driving video</span></li>
+              <li data-item="AutoCalib"><a href="https://github.com/ghostarun/AutoCalib">AutoCalib</a><span>Camera calibration</span></li>
+              <li data-item="AutoPanoP2"><a href="https://github.com/ghostarun/AutoPanoP2">AutoPanoP2</a><span>Panorama stitching with deep learning</span></li>
+            </ul>
+            <p class="note">Tower drawn from code in the shape of a Tamil gopuram. It is not one of the reconstructions.</p>
+          </div>
+        </section>
+
+        <section class="scene" data-shape="arena">
+          <div class="panel">
+            <h2>And a wrecking ball, for fun</h2>
+            <article class="lead-project" data-item="Hammond's Arena" data-about="game physics three.js grapple LAN">
+              <h3>Hammond’s Arena</h3>
+              <p>Swing, slam and launch yourself around three arenas on a grapple cable. Fight the AI, race your own ghost through ten rings, or host a LAN party.</p>
+              <a class="btn" href="https://github.com/ghostarun/hammonds-arena">Get the game</a>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <section class="downloads" id="downloads">
+        <article class="feature" data-item="ZeroFrame" data-about="gaming clip capture recorder OBS Windows Overwatch Valorant THE FINALS">
+          <div class="feature-copy">
+            <h2>ZeroFrame</h2>
+            <p>Records your matches on Windows, finds the moments worth keeping, and lets you draw on the replay. Export under 10 MB for Discord, or as a vertical Short.</p>
+            <p class="actions">
+              <a class="btn" href="https://github.com/ghostarun/zeroframe/releases/latest" data-download="zeroframe">Download for Windows</a>
+              <a class="link" href="https://github.com/ghostarun/zeroframe/blob/main/FRIENDS-BETA-SETUP.md">Setup guide</a>
+              <a class="link" href="https://github.com/ghostarun/zeroframe">Source</a>
+            </p>
+            <p class="ver" data-version="zeroframe">v8.0.0, 17 Dec 2026</p>
+          </div>
+          <figure>
+            <img src="./assets/img/zeroframe-replay.webp" width="880" height="552" alt="ZeroFrame paused on a match of THE FINALS, with an arrow and a circle drawn over a mistake" loading="lazy" />
+            <img src="./assets/img/zeroframe-timeline.webp" width="1120" height="206" alt="ZeroFrame timeline marking kills, clutches and multi-kills across a 33-minute match" loading="lazy" />
+          </figure>
+        </article>
+
+        <div class="shelf">
+          <h2>More to download</h2>
+          <ul>
+            <li data-item="Switchbox" data-about="CreepyVault accounts vault Battle.net Riot encrypted Windows">
+              <h3>Switchbox</h3>
+              <p>An encrypted vault for your own Battle.net and Riot accounts, with one-click switching. The app has no network code. It used to be called CreepyVault.</p>
+              <p class="ver" data-version="switchbox">v2.4.1, 21 Dec 2026</p>
+              <p class="go"><a href="https://github.com/ghostarun/switchbox/releases/latest" data-download="switchbox">Download</a><a href="https://github.com/ghostarun/switchbox">Source</a></p>
+            </li>
+            <li data-item="X1Box" data-about="SteelSeries Sonar Arctis Nova Razer battery tray Windows">
+              <h3>X1Box</h3>
+              <p>A small tray app that switches SteelSeries Sonar output with a hotkey and shows battery level for an Arctis Nova Pro headset and a Razer Viper V3 Pro mouse.</p>
+              <p class="ver">v2.3.1, 25 Dec 2026</p>
+              <p class="go"><a href="https://github.com/ghostarun/x1-desktop-apps/tree/x1box-v2.3.1/X1Box">Install from source</a></p>
+            </li>
+            <li data-item="Merit.gg India" data-about="esports community Glicko-2 ladder tryouts Discord">
+              <h3>Merit.gg India</h3>
+              <p>Esports tryouts where reviewers grade the play before they see the name. Includes a Glicko-2 ladder, balanced teams and a tactics board.</p>
+              <p class="ver" data-version="merit-gg-india">v4.0.0, 17 Dec 2026</p>
+              <p class="go"><a href="https://github.com/ghostarun/merit-gg-india/releases/latest">Release</a><a href="https://github.com/ghostarun/merit-gg-india">Source</a></p>
+            </li>
+            <li data-item="Control Center" data-about="local app launcher dashboard Node">
+              <h3>Control Center</h3>
+              <p>One page to start, stop and watch every local app on your PC. Runs on plain Node.js with nothing else to install.</p>
+              <p class="ver" data-version="control-center">v3.1.0, 17 Dec 2026</p>
+              <p class="go"><a href="https://github.com/ghostarun/control-center/releases/latest">Release</a><a href="https://github.com/ghostarun/control-center">Source</a></p>
+            </li>
+            <li data-item="X1 Desktop Apps" data-about="WebView2 .NET native Windows host">
+              <h3>X1 Desktop Apps</h3>
+              <p>The native Windows shells behind ZeroFrame and my other local apps. Point the generic host at any local web app to give it its own window.</p>
+              <p class="ver">v7.5.0, 17 Dec 2026</p>
+              <p class="go"><a href="https://github.com/ghostarun/x1-desktop-apps/releases/latest">Release</a><a href="https://github.com/ghostarun/x1-desktop-apps">Source</a></p>
+            </li>
+          </ul>
+          <details>
+            <summary>Check a download before you run it</summary>
+            <p>The Windows builds are not code-signed, so Windows may warn you. ZeroFrame and Switchbox releases include a <code>SHA256SUMS.txt</code>. Compare it with the hash of your file in PowerShell:</p>
+            <pre><code>Get-FileHash .\Switchbox.exe -Algorithm SHA256</code></pre>
+          </details>
         </div>
       </section>
 
-      <section id="releases" class="section">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <h2>Open-Source Releases</h2>
-              <p class="section-sub" id="sync-status">Loading latest release metadata from GitHub…</p>
-            </div>
-            <div class="filters" role="tablist" aria-label="Filter releases by category">
-              <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
-              <button class="filter-btn" data-filter="windows" role="tab" aria-selected="false">Windows Apps</button>
-              <button class="filter-btn" data-filter="gaming" role="tab" aria-selected="false">Gaming &amp; Esports</button>
-              <button class="filter-btn" data-filter="robotics" role="tab" aria-selected="false">Robotics</button>
-              <button class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Dev Tools</button>
-            </div>
-          </div>
-
-          <div id="releases-grid" class="releases-grid" aria-live="polite"></div>
-        </div>
-      </section>
-
-      <section id="robotics" class="section section-muted">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <h2>Robotics, Medical Imaging &amp; Computer Vision</h2>
-              <p class="section-sub">Selected open-source research and engineering repositories.</p>
-            </div>
-          </div>
-          <div id="archive-grid" class="archive-grid"></div>
-        </div>
-      </section>
-
-      <section id="verify" class="section">
-        <div class="container">
-          <div class="verify-card">
-            <div>
-              <h2>Verifying Windows Downloads</h2>
-              <p>
-                Every binary release ships with a <code>SHA256SUMS.txt</code> file. Because indie open-source builds are
-                unsigned, verify the checksum in Windows PowerShell before running:
-              </p>
-            </div>
-            <pre><code>Get-FileHash .\ZeroFrame-Setup-v8.0.0.exe -Algorithm SHA256
-Get-Content .\SHA256SUMS.txt</code></pre>
-          </div>
-        </div>
+      <section class="workshop" id="workshop">
+        <h2>On the bench</h2>
+        <p class="workshop-lead">Built, but not public yet.</p>
+        <ul>
+          <li data-item="T-Floor" data-about="music karaoke singing dance studio"><h3>T-Floor</h3><p>Sing or dance to a song, watch your take back, and fix it one line or one move at a time.</p></li>
+          <li data-item="Ikuzo" data-about="daily companion planner notes"><h3>Ikuzo</h3><p>A daily companion that keeps my phone, tablet and PCs on the same page.</p></li>
+          <li data-item="Stream Kit" data-about="OBS overlay streaming remote deck"><h3>Stream Kit</h3><p>Transparent OBS overlays, controlled from a phone.</p></li>
+          <li data-item="Chennai Cycling" data-about="cycling GPX rides"><h3>Chennai Cycling</h3><p>Coastal routes and ride tracking that work offline, with GPX import and export.</p></li>
+          <li data-item="Vilakku" data-about="smart home lights Tuya"><h3>Vilakku</h3><p>Smart-home switches from the desktop or a terminal. The name is Tamil for lamp.</p></li>
+        </ul>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <span>© 2026 Taruneswar Ramuu · MIT Licensed</span>
-        <div class="footer-links">
-          <a href="https://github.com/ghostarun" target="_blank" rel="noopener noreferrer">github.com/ghostarun</a>
-          <a href="https://github.com/ghostarun/ghostarun.github.io" target="_blank" rel="noopener noreferrer">Portfolio Source</a>
-        </div>
-      </div>
+    <footer>
+      <a class="foot-link" href="https://github.com/ghostarun">github.com/ghostarun</a>
+      <p>© 2026 Taruneswar Ramuu. <a href="https://github.com/ghostarun/ghostarun.github.io">Source for this site</a></p>
     </footer>
 
+    <dialog id="find" aria-label="Search projects">
+      <input id="find-q" type="search" placeholder="Search projects" aria-label="Search projects" autocomplete="off" spellcheck="false" />
+      <ul id="find-list"></ul>
+      <p id="find-none" hidden>No project matches that.</p>
+    </dialog>
+
+    <script src="./field.js" defer></script>
     <script src="./app.js" defer></script>
   </body>
 </html>

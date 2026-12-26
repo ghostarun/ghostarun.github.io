@@ -1,0 +1,6 @@
+{
+  "rule": "Nothing NSFW, ever. Only the items below may appear on this site. Tarun approves every addition.",
+  "items": ["DentoBot Glass-Box", "UR10_US", "Force-Estimation---Ultrasound", "USFE_WULPUS", "WULPUS", "DVRK_Motion_Control", "3D_Slicer_custom_prototype", "slicer_ros2_module", "MotionPlanning-Planners", "MP_RG-RRT", "Sokoban-on-Ice---Motion-Planning", "P2-SfM-NeRF", "NeRF", "VaIO-Classical", "VaIO-Deep", "P3EinsteinVision", "AutoCalib", "AutoPanoP2", "Hammond's Arena", "ZeroFrame", "Switchbox", "X1Box", "Merit.gg India", "Control Center", "X1 Desktop Apps", "T-Floor", "Ikuzo", "Stream Kit", "Chennai Cycling", "Vilakku"],
+  "repos": ["dentobot-glassbox", "UR10_US", "Force-Estimation---Ultrasound", "USFE_WULPUS", "WULPUS", "DVRK_Motion_Control", "3D_Slicer_custom_prototype", "slicer_ros2_module", "MotionPlanning-Planners", "MP_RG-RRT", "Sokoban-on-Ice---Motion-Planning", "P2-SfM-NeRF", "NeRF", "VaIO-Classical", "VaIO-Deep", "P3EinsteinVision", "AutoCalib", "AutoPanoP2", "hammonds-arena", "zeroframe", "switchbox", "x1-desktop-apps", "merit-gg-india", "control-center", "ghostarun.github.io"],
+  "media": ["assets/img/dentobot-render.webp", "assets/img/zeroframe-replay.webp", "assets/img/zeroframe-timeline.webp", "assets/img/share.jpg"]
+}
