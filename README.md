@@ -1,6 +1,6 @@
 # ghostarun.github.io
 
-My portfolio: robotics, 3D vision and open-source Windows apps. Live at <https://ghostarun.github.io>.
+My portfolio: robotics, 3D vision and Windows apps. Live at <https://ghostarun.github.io>.
 
 Plain HTML, CSS and JavaScript. No build step, no dependencies.
 
